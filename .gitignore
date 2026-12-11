@@ -1,0 +1,5 @@
+# ignore parcel-cache, modules y dist
+.parcel-cache/
+dist/
+node_modules/
+styles/
