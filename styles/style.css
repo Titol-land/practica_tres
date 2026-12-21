@@ -12,9 +12,12 @@
   --fuente_texto: system-ui, -apple-system, sans-serif;
 }
 
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  box-sizing: border-box;
   background-color: var(--color_crema);
   color: var(--color_negro);
   font-family: var(--fuente_texto);
@@ -28,11 +31,17 @@ header {
   align-items: center;
   justify-content: space-between;
   background-color: var(--color_vino_oscuro);
-  padding: 20px 5%;
+  padding: 20px 8%;
+}
+
+header img {
+  max-height: 55px;
+  margin: 0;
 }
 
 header a {
   color: var(--color_crema);
+  text-decoration: none;
 }
 
 nav {
@@ -52,21 +61,82 @@ nav a:hover {
 }
 
 /*estilos main*/
-/*main {
-  width: 92%;
-  max-width: 880px;
-  margin-left: auto;
-  margin-right: auto;
-}*/
+main {
+  flex: 1;
+  width: 100%;
+  text-align: center;
+}
+
+main a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 24px;
+  border: 1px solid var(--color_vino_oscuro);
+  color: var(--color_vino_oscuro);
+  text-decoration: none;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s;
+}
+
+main a:hover {
+  background-color: var(--color_vino_oscuro);
+  color: var(--color_crema);
+}
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 5%;
+}
 
 h1, h2 {
   font-family: var(--fuente_titulos);
   color: var(--color_vino_oscuro);
   line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+p {
+  max-width: 65ch;
+  margin: 0 auto 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*estilos footer*/
+footer {
+  background-color: var(--color_vino_oscuro);
+  color: var(--color_beige);
+  text-align: center;
+  padding: 40px 5%;
+  font-size: 14px;
+}
+
+footer a {
+  color: var(--color_crema);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: var(--color_beige);
 }
 
 /*estilos especificos pagina categoria.html*/
 .pasillo_categorias {
+  max-width: 100%;
   background: radial-gradient(circle at center, var(--color_vino_oscuro) 0%, var(--color_negro) 100%);
   color: var(--color_crema);
   padding: 60px 5%;
@@ -78,6 +148,7 @@ h1, h2 {
 .pasillo-swiper {
   width: 100%;
   max-width: 900px;
+  margin: 0 auto;
   padding-top: 20px;
   padding-bottom: 50px;
 }
@@ -88,7 +159,6 @@ h1, h2 {
   border-radius: 12px;
   padding: 30px;
   background: linear-gradient(145deg, rgba(88, 29, 38, 0.35) 0%, rgba(23, 20, 18, 0.95) 100%);
-  box-sizing: border-box;
   transition: border-color 0.3s ease;
 }
 
@@ -117,6 +187,7 @@ h1, h2 {
 
 .barricas a {
   display: inline-block;
+  margin-top: 0;
   padding: 10px 20px;
   border: 1px solid var(--color_beige);
   color: var(--color_crema);
@@ -129,11 +200,12 @@ h1, h2 {
 
 .barricas a:hover {
   background-color: var(--color_vino);
+  color: var(--color_crema);
 }
 
 .swiper-button-next,
 .swiper-button-prev {
-  color: var(--color_beige) !important;
+  color: var(--color_beige);
   transform: scale(0.7);
 }
 
@@ -142,4 +214,60 @@ h1, h2 {
   font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
+}
+
+/*estilos especificos paginas productos*/
+.galeria_detalle {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.galeria_detalle img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0;
+}
+
+.video_contenedor {
+  width: 100%;
+  max-width: 750px;
+  margin: 30px auto;
+  aspect-ratio: 16 / 9;
+}
+
+.video_contenedor iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+/*responsive*/
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  section {
+    padding: 40px 5%;
+  }
+
+  .barricas {
+    width: 270px;
+  }
+
+  .galeria_detalle {
+    grid-template-columns: 1fr;
+  }
 }
