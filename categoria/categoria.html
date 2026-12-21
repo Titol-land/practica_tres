@@ -21,30 +21,31 @@
         </section>
 
         <section class="pasillo_categorias">
-            <div class="controles_pasillo">
-                <button type="button" id="btn_anterior"></button>
-                <span id="estado_pasillo">Barrica 1 / 2</span>
-                <button type="button" id="btn_siguiente"></button>
-            </div>
-
-            <div class="barricas" id="pasillo">
-                <div class="producto_uno_barrica">
-                    <a href="">
-                        <img src="#" alt="producto_uno">
+            <div class="swiper pasillo-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide barricas">
+                        <img src="/img/producto_uno.jpg" alt="Botella de Crestatx Negre">
                         <h2>Crestatx Negre</h2>
-                        <p>Descubrir vino →</p>
-                    </a>
-                </div>
-                
-                <div class="producto_dos_barrica">
-                    <a href="">
-                        <img src="#" alt="producto_dos">
+                        <p>Crianza en roble con carácter mallorquín.</p>
+                        <a href="#det1.html">Descubrir vino →</a>
+                    </div>
+
+                    <div class="swiper-slide barricas">
+                        <img src="#/img/producto_dos.png" alt="Botella de Crestatx Blanc">
                         <h2>Crestatx Blanc</h2>
-                        <p>Descubrir vino →</p>
-                    </a>
+                        <p>Fresco, aromático y nacido de la tierra de Sa Pobla.</p>
+                        <a href="#det2.html">Descubrir vino →</a>
+                    </div>
+                </div>
+            
+                <div class="controles_swiper">
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
                 </div>
             </div>
         </section>
+
 
         <section>
             <h2>El recorrido continua...</h2>
@@ -59,5 +60,7 @@
     </main>
 
     <include src="includes/footer.html"></include>
+
+    <script type="module" src="/js/categoria.js"></script>
 </body>
 </html>

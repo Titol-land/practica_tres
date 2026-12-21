@@ -14,7 +14,6 @@
 
 body {
   margin: 0;
-  padding: 0;
   box-sizing: border-box;
   background-color: var(--color_crema);
   color: var(--color_negro);
@@ -52,12 +51,13 @@ nav a:hover {
   color: var(--color_beige);
 }
 
-.logo {
-  font-family: var(--fuente_titulos);
-  font-size: 30px;
-  letter-spacing: 5px;
-  font-weight: 700;
-}
+/*estilos main*/
+/*main {
+  width: 92%;
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+}*/
 
 h1, h2 {
   font-family: var(--fuente_titulos);
@@ -66,3 +66,80 @@ h1, h2 {
 }
 
 /*estilos especificos pagina categoria.html*/
+.pasillo_categorias {
+  background: radial-gradient(circle at center, var(--color_vino_oscuro) 0%, var(--color_negro) 100%);
+  color: var(--color_crema);
+  padding: 60px 5%;
+  text-align: center;
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.9);
+  overflow: hidden;
+}
+
+.pasillo-swiper {
+  width: 100%;
+  max-width: 900px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.barricas {
+  width: 320px;
+  border: 1px solid var(--color_marron);
+  border-radius: 12px;
+  padding: 30px;
+  background: linear-gradient(145deg, rgba(88, 29, 38, 0.35) 0%, rgba(23, 20, 18, 0.95) 100%);
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.barricas.swiper-slide-active {
+  border-color: var(--color_beige);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+}
+
+.barricas h2 {
+  color: var(--color_crema);
+  margin: 15px 0 10px;
+}
+
+.barricas p {
+  color: var(--color_beige);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.barricas img {
+  max-width: 180px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.barricas a {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--color_beige);
+  color: var(--color_crema);
+  text-decoration: none;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: background-color 0.3s;
+}
+
+.barricas a:hover {
+  background-color: var(--color_vino);
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--color_beige) !important;
+  transform: scale(0.7);
+}
+
+.swiper-pagination-fraction {
+  color: var(--color_beige);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
